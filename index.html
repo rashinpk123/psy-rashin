@@ -1,4 +1,4 @@
-<!doctype html><html><head><meta charset=utf8><meta name=description content="Online CBT-based counselling with Rashin, a counselling psychologist. Sessions in Malayalam or English."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><meta charset=utf8><meta name=description content="Online CBT-based counselling with Rashin, a counselling psychologist. Sessions in English or Malayalam."><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Rashin | Counselling Psychologist</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
@@ -26,7 +26,7 @@ body {
 body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
 .wrap { max-width: 1080px; margin: 0 auto; }
 h1, h2, h3 { font-family: var(--font-display); line-height: 1.15; margin: 0; text-wrap: balance; letter-spacing: -0.01em; }
-h1 { font-size: clamp(2.1rem, 5.5vw, 3.6rem); font-weight: 700; }
+h1 { font-size: clamp(1.9rem, 4.6vw, 2.8rem); font-weight: 700; }
 h2 { font-size: clamp(1.5rem, 3.2vw, 2.1rem); font-weight: 700; }
 h3 { font-size: 1.2rem; font-weight: 500; }
 p { margin: 0; max-width: 65ch; }
@@ -217,7 +217,7 @@ svg.art.float { float: right; width: 210px; margin: -6px 0 10px 24px; }
 .stage .c2 { width: 90px; height: 28px; left: 10%; top: 230px; box-shadow: 24px 10px 0 -3px #e6f5ec; }
 .stage .c3 { width: 70px; height: 22px; left: 20%; top: 125px; box-shadow: 18px 8px 0 -3px #e6f5ec; opacity: .8; }
 .stage .kicker { font-family: var(--font-display); font-weight: 500; font-size: clamp(1.15rem, 3.2vw, 1.5rem); color: #3b7a58; margin: 0 auto; }
-.stage .big { font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 6.4vw, 3.8rem); line-height: 1.1; letter-spacing: -.01em; color: var(--deep); margin: 12px auto 0; max-width: 18ch; text-wrap: balance; }
+.stage .big { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.9rem, 5vw, 3.1rem); line-height: 1.15; letter-spacing: -.01em; color: var(--deep); margin: 12px auto 0; max-width: 18ch; text-wrap: balance; }
 .stage .stage-btn { display: inline-block; margin-top: 28px; background: var(--deep); color: #fff; text-decoration: none; font-weight: 700; font-size: .95rem; letter-spacing: .09em; text-transform: uppercase; padding: 17px 38px; border-radius: 999px; box-shadow: 0 10px 22px rgba(33,80,58,.25); transition: transform .15s ease, background .15s ease; }
 .stage .stage-btn:hover { background: #17402d; transform: translateY(-2px); }
 .stage .scene-art { display: block; width: calc(100% + 40px); margin-left: -20px; margin-right: -20px; height: clamp(240px, 36vw, 440px); margin-top: auto; flex: none; }
@@ -313,20 +313,62 @@ html,body{overflow-x:clip}
 
 /* FAQ accordion */
 .faq { scroll-margin-top: 120px; }
-.faq-list { display: grid; gap: 12px; counter-reset: q; max-width: 820px; }
-.faq-item { counter-increment: q; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; }
-.faq-item[open] { border-color: var(--accent); }
-.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 14px; padding: 16px 20px; font-family: var(--font-display); font-weight: 500; font-size: 1.08rem; line-height: 1.3; }
+.faq-list { display: grid; gap: 2px; counter-reset: q; max-width: 820px; }
+.faq-item { counter-increment: q; }
+.faq-item summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: 8px; padding: 7px 0; font-family: var(--font-body); font-weight: 600; font-size: .95rem; line-height: 1.4; color: var(--ink); }
 .faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary::before { content: counter(q); flex: none; width: 30px; height: 30px; border-radius: 50%; background: var(--tint); color: var(--accent); display: grid; place-items: center; font-size: .9rem; font-weight: 700; }
-.faq-item summary::after { content: "+"; margin-left: auto; flex: none; font-size: 1.5rem; line-height: 1; color: var(--accent); }
+.faq-item summary::before { content: counter(q) "."; flex: none; min-width: 1.6em; color: var(--accent); }
+.faq-item summary::after { content: "+"; margin-left: 10px; flex: none; color: var(--accent); font-weight: 400; }
 .faq-item[open] summary::after { content: "\2212"; }
-.faq-item summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 14px; }
-.faq-a { padding: 0 20px 18px 64px; }
-.faq-a p { color: var(--muted); }
-.faq-more { font: inherit; font-weight: 600; background: transparent; cursor: pointer; margin-top: 16px; }
+.faq-item summary:hover { color: var(--accent); }
+.faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+.faq-a { padding: 0 0 8px calc(1.6em + 8px); }
+.faq-a p { color: var(--muted); font-size: 1rem; }
+.faq-more { font: inherit; font-size: .95rem; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 6px 0; margin-top: 8px; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
 .faq-cta { margin-top: 24px; }
-@media (max-width: 560px) { .faq-a { padding-left: 20px; } .faq-item summary { padding: 14px 16px; } }
+
+/* Floating WhatsApp button */
+.wa-float { position: fixed; z-index: 40; right: 20px; bottom: 20px; width: 58px; height: 58px; border-radius: 50%; background: #25D366; color: #fff; display: grid; place-items: center; box-shadow: 0 6px 18px rgba(0,0,0,.22); transition: transform .15s ease, box-shadow .15s ease; }
+.wa-float:hover { transform: scale(1.07); box-shadow: 0 8px 22px rgba(0,0,0,.28); }
+.wa-float:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wa-float svg { width: 32px; height: 32px; fill: currentColor; }
+@media (max-width: 760px) { .wa-float { right: 14px; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); width: 54px; height: 54px; } }
+
+/* Ask a question helper */
+.ask-btn { position: fixed; z-index: 41; right: 90px; bottom: 28px; height: 42px; display: inline-flex; align-items: center; gap: 8px; padding: 0 18px 0 14px; border: 0; border-radius: 999px; background: var(--deep, #1f4f3a); color: #fff; font: inherit; font-weight: 600; font-size: .92rem; cursor: pointer; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+.ask-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.ask-btn:hover { filter: brightness(1.1); }
+.ask-btn:focus-visible, .ask-x:focus-visible, .ask-chip:focus-visible, .ask-go:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.ask-panel { position: fixed; z-index: 42; right: 20px; bottom: 92px; width: 360px; max-width: calc(100vw - 24px); height: min(540px, calc(100vh - 120px)); display: flex; flex-direction: column; background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 18px 48px rgba(0,0,0,.25); overflow: hidden; }
+.ask-panel[hidden] { display: none; }
+.ask-head { flex: none; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; background: var(--tint); font-family: var(--font-display); font-weight: 700; }
+.ask-x { border: 0; background: none; font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--ink); padding: 0 4px; }
+.ask-thread { flex: 1; min-height: 0; overflow-y: auto; padding: 14px 14px 6px; display: flex; flex-direction: column; gap: 10px; }
+.ask-msgbox { max-width: 92%; padding: 10px 13px; border-radius: 16px; font-size: .95rem; line-height: 1.5; display: grid; gap: 8px; }
+.ask-msgbox.me { align-self: flex-end; background: var(--accent); color: var(--accent-ink, #fff); border-bottom-right-radius: 4px; }
+.ask-msgbox.bot { align-self: flex-start; background: var(--tint); color: var(--ink); border-bottom-left-radius: 4px; }
+.ask-msgbox p { margin: 0; }
+.ask-msgbox a:not(.ask-book) { color: var(--accent); }
+.ask-typing { align-self: flex-start; display: flex; gap: 5px; padding: 13px 15px; background: var(--tint); border-radius: 16px; border-bottom-left-radius: 4px; }
+.ask-typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--muted); opacity: .45; animation: askdot 1s infinite ease-in-out; }
+.ask-typing i:nth-child(2) { animation-delay: .15s; }
+.ask-typing i:nth-child(3) { animation-delay: .3s; }
+@keyframes askdot { 0%, 60%, 100% { transform: translateY(0); opacity: .35; } 30% { transform: translateY(-5px); opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .ask-typing i { animation: none; opacity: .7; } }
+.ask-res b { display: block; margin-bottom: 3px; }
+.ask-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.ask-chip { font: inherit; font-size: .84rem; padding: 6px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; color: var(--ink); cursor: pointer; text-align: left; }
+.ask-chip:hover { border-color: var(--accent); color: var(--accent); }
+.ask-crisis { background: #fff4e5; border: 1px solid #f0c27a; border-radius: 10px; padding: 9px 11px; }
+.ask-book { display: inline-block; justify-self: start; padding: 8px 15px; border-radius: 10px; background: var(--accent); color: var(--accent-ink, #fff) !important; text-decoration: none; font-weight: 600; font-size: .9rem; }
+.ask-form { flex: none; display: flex; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--line); }
+.ask-form input { flex: 1; min-width: 0; font: inherit; font-size: 1rem; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; }
+.ask-go { font: inherit; font-weight: 600; border: 0; border-radius: 10px; padding: 0 16px; background: var(--accent); color: var(--accent-ink, #fff); cursor: pointer; }
+.ask-note { flex: none; padding: 0 16px 10px; font-size: .76rem; color: var(--muted); }
+@media (max-width: 760px) {
+  .ask-btn { right: 76px; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
+  .ask-panel { right: 12px; left: 12px; width: auto; max-width: none; bottom: calc(136px + env(safe-area-inset-bottom, 0px)); height: calc(100vh - 220px); max-height: 560px; }
+}
 </style>
 
 <header class="top">
@@ -338,13 +380,20 @@ html,body{overflow-x:clip}
       <a href="#about" data-p="about">About</a>
       <a href="#services" data-p="services">Services</a>
       <a href="#fees" data-p="fees">Appointments &amp; Fees</a>
-      <a href="#faq" data-p="faq">FAQ</a>
       <a href="#contact" data-p="contact">Contact</a>
     </nav>
   </div>
 </header>
 
-<a class="wa-bar" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book on WhatsApp</a>
+<a class="wa-float" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener" aria-label="Book a session on WhatsApp" title="Book a session"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.84 3 3 8.83 3 16.02c0 2.3.6 4.54 1.74 6.52L3 29l6.64-1.7a13.03 13.03 0 0 0 6.4 1.64h.01C23.23 28.94 29 23.1 29 15.92 29 12.44 27.64 9.17 25.18 6.7A12.9 12.9 0 0 0 16.04 3zm0 23.7h-.01a10.8 10.8 0 0 1-5.5-1.5l-.4-.23-3.94 1.01 1.05-3.84-.26-.4a10.76 10.76 0 0 1-1.65-5.74c0-5.96 4.86-10.8 10.83-10.8 2.89 0 5.6 1.12 7.64 3.17a10.74 10.74 0 0 1 3.16 7.64c0 5.96-4.86 10.8-10.92 10.8zm5.93-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.11-.51-.16-.73.16-.22.32-.84 1.06-1.03 1.28-.19.22-.38.24-.7.08-.32-.16-1.37-.5-2.6-1.6-.96-.86-1.6-1.91-1.8-2.23-.19-.32-.02-.5.14-.66.15-.14.32-.38.48-.57.16-.19.22-.32.32-.54.11-.22.05-.4-.03-.57-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.32-1.14 1.11-1.14 2.7s1.17 3.13 1.33 3.35c.16.22 2.3 3.5 5.57 4.91.78.34 1.38.54 1.86.69.78.25 1.5.21 2.06.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.14-.3-.22-.62-.38z"/></svg></a>
+<button class="ask-btn" id="ask-btn" type="button" aria-expanded="false" aria-controls="ask-panel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Ask a question</button>
+<div class="ask-panel" id="ask-panel" role="dialog" aria-label="Ask a question" hidden>
+  <div class="ask-head"><span>Ask a question</span><button class="ask-x" id="ask-x" type="button" aria-label="Close">&times;</button></div>
+  <div class="ask-thread" id="ask-thread" aria-live="polite"></div>
+  <div class="ask-form"><input id="ask-q" type="text" placeholder="Type your question…" aria-label="Type your question" autocomplete="off"><button class="ask-go" id="ask-go" type="button">Send</button></div>
+  <div class="ask-note">This isn&rsquo;t therapy or crisis support. If you&rsquo;re in danger, call 112 or Tele-MANAS 14416.</div>
+</div>
+<a class="wa-bar" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="sprig" viewBox="0 0 120 160"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M60 156C58 120 62 80 60 14"/><path d="M60 120C40 116 28 102 26 84C46 86 58 100 60 120Z"/><path d="M60 98C80 94 92 80 94 62C74 64 62 78 60 98Z"/><path d="M60 72C42 68 32 56 30 40C48 42 58 54 60 72Z"/><path d="M60 50C76 46 84 36 86 22C70 24 62 34 60 50Z"/></g></symbol></svg>
 
@@ -379,7 +428,8 @@ html,body{overflow-x:clip}
         <g class="m-wave"><path d="M247 162C268 162 278 142 272 120" fill="none" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/><circle cx="272" cy="114" r="7" fill="#fff" stroke="#1f2d28" stroke-width="5"/></g>
         <path d="M188 220V238M212 220V238" stroke="#1f2d28" stroke-width="5" stroke-linecap="round"/>
       </g></g></g>
-    <rect x="-400" y="398" width="2000" height="40" fill="#fff"/>
+    <g fill="#eaf6ee"><circle cx="-120" cy="404" r="34"/><circle cx="-56" cy="404" r="34"/><circle cx="8" cy="404" r="34"/><circle cx="72" cy="404" r="34"/><circle cx="136" cy="404" r="34"/><circle cx="200" cy="404" r="34"/><circle cx="264" cy="404" r="34"/><circle cx="328" cy="404" r="34"/><circle cx="392" cy="404" r="34"/><circle cx="456" cy="404" r="34"/><circle cx="520" cy="404" r="34"/><circle cx="584" cy="404" r="34"/><circle cx="648" cy="404" r="34"/><circle cx="712" cy="404" r="34"/><circle cx="776" cy="404" r="34"/><circle cx="840" cy="404" r="34"/><circle cx="904" cy="404" r="34"/><circle cx="968" cy="404" r="34"/><circle cx="1032" cy="404" r="34"/><circle cx="1096" cy="404" r="34"/><circle cx="1160" cy="404" r="34"/><circle cx="1224" cy="404" r="34"/><circle cx="1288" cy="404" r="34"/></g>
+    <g fill="#fff"><circle cx="-100" cy="420" r="38"/><circle cx="-24" cy="420" r="38"/><circle cx="52" cy="420" r="38"/><circle cx="128" cy="420" r="38"/><circle cx="204" cy="420" r="38"/><circle cx="280" cy="420" r="38"/><circle cx="356" cy="420" r="38"/><circle cx="432" cy="420" r="38"/><circle cx="508" cy="420" r="38"/><circle cx="584" cy="420" r="38"/><circle cx="660" cy="420" r="38"/><circle cx="736" cy="420" r="38"/><circle cx="812" cy="420" r="38"/><circle cx="888" cy="420" r="38"/><circle cx="964" cy="420" r="38"/><circle cx="1040" cy="420" r="38"/><circle cx="1116" cy="420" r="38"/><circle cx="1192" cy="420" r="38"/><circle cx="1268" cy="420" r="38"/></g>
   </svg>
 </section>
 
@@ -393,10 +443,6 @@ html,body{overflow-x:clip}
         <span class="banner">Now offering online counselling</span>
         <h1>Steady support for the things on your mind.</h1>
         <p class="lede">Confidential, CBT-based sessions over secure video, with a psychologist who listens first and gives you practical tools you can use between sessions.</p>
-        <div class="btns">
-          <a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book an appointment</a>
-          <a class="btn line" href="#about">Learn more</a>
-        </div>
       </div>
       <aside class="panel" aria-label="At a glance">
         <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
@@ -410,32 +456,32 @@ html,body{overflow-x:clip}
           </figcaption>
         </figure>
         <dl>
-          <div><dt>Format</dt><dd>Online, one-to-one</dd></div>
+          <div><dt>Format</dt><dd>Online</dd></div>
           <div><dt>Approach</dt><dd>Mindfulness-integrated CBT</dd></div>
-          <div><dt>Languages</dt><dd>Malayalam only</dd></div>
+          <div><dt>Languages</dt><dd>English or Malayalam</dd></div>
         </dl>
       </aside>
     </div>
 
     <div>
-      <div class="sec-head"><span class="eyebrow">Our mission</span><h2>Counselling accessible to everyone, without barriers.</h2></div>
-      <p>I believe good mental health support should be within reach of everyone who needs it, whatever their circumstances. Sessions are online, in Malayalam or English.</p>
+      <div class="sec-head"><h2>Counselling accessible to everyone, without barriers.</h2></div>
+      <p>I believe good mental health support should be within reach of everyone who needs it, whatever their circumstances. Sessions are online, in English or Malayalam.</p>
     </div>
 
     <div>
-      <div class="sec-head"><span class="eyebrow">Why work with me</span><h2>What you can expect</h2></div>
+      <div class="sec-head"><h2>What you can expect</h2></div>
       <div class="three four">
         <div><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="15" r="7"/><path d="M10 40c0-8 6-13 14-13s14 5 14 13"/><path d="M19 31l5 5 5-5"/></svg></span><h3>Experienced therapist</h3><p>Mindfulness-integrated CBT with clear goals, structured sessions and regular reviews of your progress.</p></div>
         <div><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6.5 17-15 21C15.5 39 9 32 9 22V11z"/><path d="M17 24l5 5 9-10"/></svg></span><h3>Secure and confidential</h3><p>Your information stays private, and the work follows professional ethical guidelines.</p></div>
-        <div><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="26" height="24" rx="3"/><path d="M32 21l10-6v18l-10-6z"/></svg></span><h3>Online from anywhere</h3><p>Meet from home on secure video, in Malayalam or English, at a time that suits you.</p></div>
+        <div><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="12" width="26" height="24" rx="3"/><path d="M32 21l10-6v18l-10-6z"/></svg></span><h3>Online from anywhere</h3><p>Meet from home on secure video, in English or Malayalam, at a time that suits you.</p></div>
         <div><span class="ico"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 36h36"/><path d="M12 36V24"/><path d="M24 36V16"/><path d="M36 36V8"/></svg></span><h3>Sliding scale for genuine need</h3><p>If the fee is a real barrier, a sliding scale is offered to those in genuine financial need. Contact us to discuss.</p></div>
       </div>
     </div>
 
     <div>
-      <div class="sec-head"><span class="eyebrow">Areas of treatment</span><h2>What we can work on together</h2></div>
+      <div class="sec-head"><h2>What we can work on together</h2></div>
       <svg class="art float" viewBox="0 0 200 160" role="img" aria-label="Illustration of a head in profile with a small plant growing inside"><circle cx="100" cy="84" r="72" fill="#f2faf6"/><path d="M70 142C70 122 52 110 52 84C52 50 76 28 108 28C140 28 160 50 160 78C160 88 164 94 168 100L158 104C160 112 156 118 148 120V142Z" fill="#d6eee2" stroke="#2a8a64" stroke-width="3" stroke-linejoin="round"/><path d="M104 114V72" fill="none" stroke="#2a8a64" stroke-width="3" stroke-linecap="round"/><path d="M104 86C92 86 84 78 84 66C96 66 104 74 104 86Z" fill="#2a8a64"/><path d="M104 76C116 76 124 68 124 56C112 56 104 64 104 76Z" fill="#4aa87f"/><path d="M134 104C126 98 128 91 133 91C135 91 134 93 134 93C134 93 135 91 137 91C142 91 142 98 134 104Z" fill="#e8b36f"/><circle cx="40" cy="52" r="4" fill="#f2cf9c"/><circle cx="168" cy="40" r="3" fill="#2a8a64" opacity=".5"/><circle cx="30" cy="120" r="3" fill="#2a8a64" opacity=".5"/></svg>
-      <div class="marquee" aria-label="Areas of treatment"><div class="mrow" style="--dur:38s"><ul class="chips mtrack"><li>Anxiety</li><li>Depression</li><li>Stress and burnout</li><li>Panic</li></ul></div><div class="mrow rev" style="--dur:46s"><ul class="chips mtrack"><li>Social anxiety</li><li>Obsessive thoughts</li><li>Self-esteem</li><li>Anger</li></ul></div><div class="mrow" style="--dur:34s"><ul class="chips mtrack"><li>Relationship issues</li><li>Sleep difficulties</li><li>Academic and career concerns</li></ul></div></div>
+      <div class="marquee" aria-label="Areas of treatment"><div class="mrow" style="--dur:38s"><ul class="chips mtrack"><li>Anxiety</li><li>Depression</li><li>Stress and burnout</li><li>Panic</li></ul></div><div class="mrow rev" style="--dur:46s"><ul class="chips mtrack"><li>Social anxiety</li><li>Obsessive thoughts</li><li>Self-esteem</li><li>Anger</li></ul></div><div class="mrow" style="--dur:34s"><ul class="chips mtrack"><li>Relationship issues</li><li>Sleep difficulties</li><li>Academic concerns</li></ul></div></div>
       
     </div>
 
@@ -449,30 +495,29 @@ html,body{overflow-x:clip}
       </ol>
     </div>
 
-    <div id="faq" class="faq">
+    <div id="faq" class="faq" hidden>
       <div class="sec-head"><span class="eyebrow">FAQ</span><h2>Frequently Asked Questions</h2><p class="faq-sub">Some things you may want to know before beginning counselling.</p></div>
       <div class="faq-list" id="faq-list">
         <details class="faq-item"><summary>Is online counselling as effective as face-to-face counselling?</summary><div class="faq-a"><p>Yes. Online counselling can be an effective way to receive psychological support for many common emotional and mental health concerns.</p></div></details>
-        <details class="faq-item"><summary>What if I am unsure whether I need counselling?</summary><div class="faq-a"><p>You don't have to be completely sure before reaching out. If something has been troubling you or affecting your everyday life, <a href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">an initial conversation</a> can help you explore whether counselling might be useful.</p></div></details>
-        <details class="faq-item"><summary>Do I need to have a mental health diagnosis to attend counselling?</summary><div class="faq-a"><p>Not at all. You don't need a diagnosis or a specific problem to seek counselling. You can reach out whenever you feel overwhelmed, emotionally distressed or simply want to understand yourself better.</p></div></details>
-        <details class="faq-item"><summary>What concerns can I seek counselling for?</summary><div class="faq-a"><p>You can seek support for <a href="#services">various concerns</a>, including anxiety, depression, stress, panic, social anxiety, relationship difficulties, low self-esteem, anger, sleep difficulties and academic or career-related concerns.</p></div></details>
-        <details class="faq-item"><summary>What therapeutic approach do you follow?</summary><div class="faq-a"><p><a href="#about">My primary approach</a> is Cognitive Behavioural Therapy (CBT), integrated with mindfulness techniques. It focuses on understanding the relationship between thoughts, emotions and behaviours and developing practical ways to manage difficulties.</p></div></details>
-        <details class="faq-item"><summary>Are counselling sessions conducted online or offline?</summary><div class="faq-a"><p>Currently, <a href="#fees">sessions are conducted online</a> through Google Meet. You can attend from a comfortable and private space with a stable internet connection.</p></div></details>
-        <details class="faq-item"><summary>How long does each counselling session last?</summary><div class="faq-a"><p>Each individual counselling session lasts <a href="#fees">approximately 50 minutes</a>.</p></div></details>
-        <details class="faq-item" hidden><summary>What language can I use during counselling?</summary><div class="faq-a"><p>Sessions are available in Malayalam and English, allowing you to communicate in a language in which you feel comfortable.</p></div></details>
+        <details class="faq-item" hidden><summary>What if I am unsure whether I need counselling?</summary><div class="faq-a"><p>You don't have to be completely sure before reaching out. If something has been troubling you or affecting your everyday life, <a href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">an initial conversation</a> can help you explore whether counselling might be useful.</p></div></details>
+        <details class="faq-item" hidden><summary>Do I need to have a mental health diagnosis to attend counselling?</summary><div class="faq-a"><p>Not at all. You don't need a diagnosis or a specific problem to seek counselling. You can reach out whenever you feel overwhelmed, emotionally distressed or simply want to understand yourself better.</p></div></details>
+        <details class="faq-item" hidden><summary>What concerns can I seek counselling for?</summary><div class="faq-a"><p>You can seek support for <a href="#services">various concerns</a>, including anxiety, depression, stress, panic, social anxiety, relationship difficulties, low self-esteem, anger, sleep difficulties and academic concerns.</p></div></details>
+        <details class="faq-item" hidden><summary>What therapeutic approach do you follow?</summary><div class="faq-a"><p><a href="#about">My primary approach</a> is Cognitive Behavioural Therapy (CBT), integrated with mindfulness techniques. It focuses on understanding the relationship between thoughts, emotions and behaviours and developing practical ways to manage difficulties.</p></div></details>
+        <details class="faq-item" hidden><summary>Are counselling sessions conducted online or offline?</summary><div class="faq-a"><p>Currently, <a href="#fees">sessions are conducted online</a> through Google Meet. You can attend from a comfortable and private space with a stable internet connection.</p></div></details>
+        <details class="faq-item" hidden><summary>How long does each counselling session last?</summary><div class="faq-a"><p>Each individual counselling session lasts <a href="#fees">approximately 50 minutes</a>.</p></div></details>
+        <details class="faq-item" hidden><summary>What language can I use during counselling?</summary><div class="faq-a"><p>Sessions are available in English or Malayalam, allowing you to communicate in a language in which you feel comfortable.</p></div></details>
         <details class="faq-item" hidden><summary>How much does a counselling session cost?</summary><div class="faq-a"><p>An individual 50-minute session costs <a href="#fees">₹700</a>. A sliding-scale fee is also available for individuals experiencing genuine financial difficulties. You can <a href="#contact">contact me</a> to discuss this.</p></div></details>
         <details class="faq-item" hidden><summary>How can I book an appointment?</summary><div class="faq-a"><p>Booking is simple. <a href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Send a message through WhatsApp</a> to discuss your concerns, check availability and schedule a suitable appointment.</p></div></details>
         <details class="faq-item" hidden><summary>Will my conversations remain confidential?</summary><div class="faq-a"><p>Yes. Your privacy is respected, and information shared during counselling is handled confidentially in accordance with professional ethical guidelines. Applicable safety and legal exceptions to confidentiality will be explained.</p></div></details>
       </div>
-      <button class="btn line faq-more" id="faq-more" type="button" aria-expanded="false" aria-controls="faq-list">Show 4 more questions</button>
-      <div class="btns faq-cta"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book on WhatsApp</a><a class="btn line" href="#contact">More ways to reach me</a></div>
+      <button class="faq-more" id="faq-more" type="button" aria-expanded="false" aria-controls="faq-list">Show more questions</button>
     </div>
 
     <div class="panel" style="grid-template-columns:minmax(0,1fr);">
       <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
       <h2>Ready to start?</h2>
       <p>Send a message on WhatsApp to book your session.</p>
-      <div class="btns" style="margin-top:4px"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Contact us</a></div>
+      <div class="btns"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a></div>
     </div>
   </div>
 </section>
@@ -492,9 +537,9 @@ html,body{overflow-x:clip}
         <div><dt>Professional experience</dt><dd><b>Psychologist</b>, Private Practice (2025 – present)<br><b>Assistant Professor</b>, Safi Institute of Advanced Studies, Autonomous (2025 – 2026)</dd></div>
         <div><dt>Training</dt><dd><b>Mindfulness-integrated Cognitive Behavioural Therapy</b>, Dr. Palanthara’s Centre for Mindful Living, 2025<br><b>Child Psychology</b>, Relicus Psychological Services, 2026</dd></div>
         <div><dt>Approach</dt><dd>Cognitive-behavioural therapy with mindfulness techniques.</dd></div>
-        <div><dt>Languages</dt><dd>Malayalam and English</dd></div>
+        <div><dt>Languages</dt><dd>English or Malayalam</dd></div>
       </dl>
-      <div class="btns"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book an appointment</a></div>
+      <div class="btns"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a></div>
     </div>
   </div>
 
@@ -518,7 +563,7 @@ html,body{overflow-x:clip}
   <div class="stack">
     <div class="sec-head"><span class="eyebrow">Counselling services</span><h1>How I can help</h1></div>
     <div class="cards">
-      <div class="card" style="max-width:560px"><h3>Individual online counselling</h3><p>One-to-one CBT sessions for anxiety, low mood, stress and everyday struggles. Each session is 50 minutes.</p><a href="#fees">See fees</a></div>
+      <div class="card" style="max-width:560px"><h3>Individual online counselling</h3><p>Online CBT sessions for anxiety, low mood, stress and everyday struggles. Each session is 50 minutes.</p><a href="#fees">See fees</a></div>
     </div>
   </div>
 </section>
@@ -541,7 +586,7 @@ html,body{overflow-x:clip}
       <div class="card"><h3>Mode</h3><p>Online through Google Meet. You need a quiet, private space and a stable connection.</p></div>
       <div class="card"><h3>Payment</h3><p>UPI or bank transfer.</p></div>
     </div>
-    <div class="btns" style="margin-top:0"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book an appointment</a></div>
+    <div class="btns" style="margin-top:0"><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a></div>
   </div>
 </section>
 
@@ -550,7 +595,7 @@ html,body{overflow-x:clip}
   <div class="stack">
     <div class="sec-head"><span class="eyebrow">Contact</span><h1>Contact us today to book your appointment.</h1></div>
     <div class="contact">
-      <div class="card"><h3>WhatsApp</h3><p>Tap to open WhatsApp with your message ready to send.</p><div><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book on WhatsApp</a></div></div>
+      <div class="card"><h3>WhatsApp</h3><p>Tap to open WhatsApp with your message ready to send.</p><div><a class="btn fill" href="https://wa.me/918547168957?text=I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener">Book a session</a></div></div>
       <div class="card"><h3>Email</h3><div class="row"><b id="v-email">psy.rashin@gmail.com</b><button class="copy" data-copy="v-email" type="button">Copy</button></div></div>
       <div class="card"><h3>Phone</h3><div class="row"><b id="v-phone">+91 85471 68957</b><button class="copy" data-copy="v-phone" type="button">Copy</button></div></div>
       <div class="card"><h3>Instagram</h3><div class="row"><b id="v-ig">@psychologist.rashin</b><button class="copy" data-copy="v-ig" type="button">Copy</button> <a class="copy-link" href="https://www.instagram.com/psychologist.rashin" target="_blank" rel="noopener">Open</a></div></div>
@@ -634,13 +679,172 @@ html,body{overflow-x:clip}
   (function () {
     var btn = document.getElementById("faq-more");
     if (!btn) return;
-    var extra = document.querySelectorAll("#faq-list .faq-item[hidden]");
-    var open = false;
+    var items = Array.prototype.slice.call(document.querySelectorAll("#faq-list .faq-item"));
+    var shown = 1, STEP = 3;
+    function render() {
+      items.forEach(function (d, i) { d.hidden = i >= shown; if (i >= shown) d.open = false; });
+      var left = items.length - shown;
+      btn.setAttribute("aria-expanded", left === 0 ? "true" : "false");
+      btn.textContent = left === 0 ? "Show fewer questions" : "Show more questions";
+    }
     btn.addEventListener("click", function () {
-      open = !open;
-      extra.forEach(function (d) { d.hidden = !open; });
-      btn.setAttribute("aria-expanded", open ? "true" : "false");
-      btn.textContent = open ? "Show fewer questions" : "Show " + extra.length + " more questions";
+      shown = shown >= items.length ? 1 : Math.min(items.length, shown + STEP);
+      render();
+    });
+    render();
+  })();
+  (function () {
+    var btn = document.getElementById("ask-btn"), panel = document.getElementById("ask-panel");
+    if (!btn || !panel) return;
+    var input = document.getElementById("ask-q"), thread = document.getElementById("ask-thread");
+    var KEYS = [
+      "effective effectiveness works work online video internet compare face-to-face in-person",
+      "unsure sure need whether start begin doubt confused ready",
+      "diagnosis diagnosed disorder condition label illness",
+      "concerns issues problems anxiety depression stress panic social relationship esteem anger sleep academic topics help",
+      "approach therapy cbt cognitive behavioural behavioral mindfulness method technique style",
+      "online offline google meet video call zoom home location place",
+      "long duration minutes time length hour",
+      "language malayalam english speak talk",
+      "cost fee fees price charge rate pay payment rupees money much afford sliding scale cheap expensive",
+      "book booking appointment schedule slot availability whatsapp reserve",
+      "confidential confidentiality privacy private secret safe data"
+    ];
+    var STOP = "a an the is are am do does did i me my you your we can could would should how what when where which who will to of in on for it be as at or and with about this that there any have has get session sessions counselling counseling".split(" ");
+    var items = Array.prototype.map.call(document.querySelectorAll("#faq-list .faq-item"), function (d, i) {
+      var q = d.querySelector("summary").textContent.trim(), a = d.querySelector(".faq-a p");
+      return { q: q, html: a.innerHTML, qw: q.toLowerCase(), aw: a.textContent.toLowerCase(), k: (KEYS[i] || "").split(" ") };
+    });
+    function hit(list, t) { return list.some(function (w) { return w === t || (t.length >= 4 && w.indexOf(t.slice(0, 4)) === 0 && Math.abs(w.length - t.length) <= 3); }); }
+    function score(it, tokens) {
+      var sc = 0, qw = it.qw.split(/[^a-z0-9\u20b9]+/), aw = it.aw.split(/[^a-z0-9\u20b9]+/);
+      tokens.forEach(function (t) { if (hit(it.k, t)) sc += 3; if (hit(qw, t)) sc += 2; if (hit(aw, t)) sc += 1; });
+      return sc;
+    }
+    var CRISIS = /(suicid|kill myself|end my life|want to die|self[- ]?harm|hurt myself|harm myself|emergency|crisis)/i;
+    var HI_WORD = /^(h+i+|h+e+l+o+|h+l+o+|h+e+y+|h+a+i+|hola|yo|howdy|greetings|namaste|namaskaram|namaskar|vanakkam|salaam|salam|assalamu|assalam|good|gm|ge)$/;
+    var HI_REST = "there rashin doctor dr doc sir madam maam mam miss ma am ji all everyone everybody folks guys team friend buddy dear alaikum alaykum alaikkum wa morning afternoon evening day".split(" ");
+    var HOW = /(how are you|how r u|how are u|how do you do|how\u2019?s it going|hows it going|what\u2019?s up|whats up|wassup|sukhamano|sughamano|sugham aano|enthokke und)/i;
+    var THX = /^(thanks?|thank you|thankyou|thx|thanks a lot|thank you so much)[\s!.]*$/i;
+    var ACK = /^(ok|okay|great|nice|cool|got it|fine|good|alright|sure)[\s!.]*$/i;
+    var BYE = /^(bye+|goodbye|good night|gn|see you|see ya|take care|ok bye|tata)[\s!.]*$/i;
+    var WHO = /(who are you|what are you|are you (a |an )?(bot|robot|ai|human|real|person|machine|chatbot)|your name|who am i (talking|speaking|chatting))/i;
+    var RASHIN = /(who is rashin|about rashin|tell me about (rashin|you|yourself)|qualification|qualified|credentials|degree|is rashin|are you a (psychologist|doctor|therapist|counsellor|counselor))/i;
+    var WHERE = /(where are you|where is rashin|where is (the )?(clinic|office)|located|location|address|clinic|office)/i;
+    var HELP = /^(help|what can you do|what can i ask|what do you know|menu|options)[\s?!.]*$/i;
+    var EMO = /\b(i(\u2019?m| am)|im|i feel|feeling)\b.*\b(sad|anxious|anxiety|depress\w*|stress\w*|lonely|overwhelm\w*|low|worried|panic\w*|tired|hopeless|scared|afraid|upset|angry|numb|struggling|not okay|not ok)\b/i;
+    var PRACTICAL = /\b(fees?|cost|price|book|how much|how long|language|online|confidential|appointment|sessions?|diagnos\w*)\b/i;
+    var HELLO_TAIL = " I can answer questions about sessions, fees, booking, language and privacy. Type a question or pick one below.";
+
+    function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
+    function toEnd() { thread.scrollTop = thread.scrollHeight; }
+    function waLink(label, text) {
+      var a = el("a", "ask-book", label); a.target = "_blank"; a.rel = "noopener";
+      a.href = "https://wa.me/918547168957?text=" + encodeURIComponent(text || "I would like to book an appointment"); return a;
+    }
+    function userSays(t) { thread.appendChild(el("div", "ask-msgbox me", t)); toEnd(); }
+    var queue = [], busy = false, reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    function typingDots() {
+      var t = el("div", "ask-typing"); t.setAttribute("role", "status"); t.setAttribute("aria-label", "Typing");
+      t.appendChild(el("i")); t.appendChild(el("i")); t.appendChild(el("i"));
+      thread.appendChild(t); toEnd(); return t;
+    }
+    function next() {
+      if (!queue.length) { busy = false; return; }
+      busy = true;
+      var job = queue.shift(), spec = job.spec;
+      if (job.u) userSays(job.u);
+      var t = typingDots();
+      setTimeout(function () { t.remove(); botSays(spec); next(); }, reduce ? 250 : 750 + Math.floor(Math.random() * 350));
+    }
+    function reply(spec, u) { queue.push({ spec: spec, u: u || null }); if (!busy) next(); }
+    function botSays(spec) {
+      var d = el("div", "ask-msgbox bot");
+      if (spec.crisis) { var c = el("div", "ask-crisis"); c.innerHTML = "<b>If you are in danger or thinking of harming yourself, please call 112 or Tele-MANAS 14416 now.</b><br>You don&rsquo;t have to go through this alone."; d.appendChild(c); }
+      if (spec.msg) {
+        var p = el("p", "", spec.msg);
+        if (spec.link) { p.appendChild(document.createTextNode(" ")); var l = el("a", "", spec.link[0]); l.href = spec.link[1]; p.appendChild(l); }
+        d.appendChild(p);
+      }
+      (spec.items || []).forEach(function (it) {
+        var r = el("div", "ask-res"); r.appendChild(el("b", "", it.q));
+        var pp = document.createElement("p"); pp.innerHTML = it.html; r.appendChild(pp); d.appendChild(r);
+      });
+      if (spec.chips) {
+        var cw = el("div", "ask-chips");
+        [8, 9, 5, 10, 7].forEach(function (i) {
+          if (!items[i]) return;
+          var b = el("button", "ask-chip", items[i].q); b.type = "button";
+          b.addEventListener("click", function () { reply({ items: [items[i]], book: true }, items[i].q); });
+          cw.appendChild(b);
+        });
+        d.appendChild(cw);
+      }
+      if (spec.wa) d.appendChild(waLink(spec.wa[0], spec.wa[1]));
+      else if (spec.book) d.appendChild(waLink("Book a session"));
+      thread.appendChild(d); toEnd();
+    }
+    function greeting(w) {
+      var first = w[0], rest = w.slice(1).join(" "), g = "Hello!";
+      if (first === "good" || first === "gm") {
+        if (first === "good" && !/^(morning|afternoon|evening|day)$/.test(w[1] || "")) return null;
+        g = first === "gm" || w[1] === "morning" ? "Good morning!" : w[1] === "afternoon" ? "Good afternoon!" : w[1] === "evening" ? "Good evening!" : "Hello!";
+      } else if (first === "ge") { return null; }
+      else if (first === "namaste") g = "Namaste!";
+      else if (first === "namaskaram" || first === "namaskar") g = "Namaskaram!";
+      else if (first === "vanakkam") g = "Vanakkam!";
+      else if (first === "salaam" || first === "salam" || first === "assalamu") g = "Wa alaikum assalam!";
+      if (g === "Hello!") { var tod = /\b(morning|afternoon|evening)\b/.exec(rest); if (tod) g = "Good " + tod[1] + "!"; }
+      return g + HELLO_TAIL;
+    }
+    function smalltalk(t) {
+      var w = t.toLowerCase().split(/[^a-z]+/).filter(Boolean), gr;
+      if (CRISIS.test(t)) return { crisis: true, msg: "If you\u2019d like to talk to someone, Rashin offers online sessions.", book: true };
+      if (/^[\s\u{1F44B}\u{1F64F}\u{1F3FB}-\u{1F3FF}]+$/u.test(t)) return { msg: "Hello!" + HELLO_TAIL, chips: true };
+      if (w.length && HI_WORD.test(w[0]) && w.slice(1).every(function (x) { return HI_REST.indexOf(x) >= 0 || HI_WORD.test(x); }) && (gr = greeting(w))) return { msg: gr, chips: true };
+      if (HOW.test(t)) return { msg: (w.length && HI_WORD.test(w[0]) ? "Hello! " : "") + "I\u2019m doing well, thank you for asking! How can I help you today?", chips: true };
+      if (THX.test(t)) return { msg: "You\u2019re welcome! Ask me anything else, or book a session whenever you\u2019re ready.", chips: true };
+      if (ACK.test(t)) return { msg: "Great! Ask me anything else, or pick a question below.", chips: true };
+      if (BYE.test(t)) return { msg: "Take care! You can message me on WhatsApp anytime.", book: true };
+      if (HELP.test(t)) return { msg: "I can answer common questions about how sessions work, fees, booking, languages, the approach used and privacy. Pick one below or type your own.", chips: true };
+      if (WHO.test(t)) return { msg: "I\u2019m a simple automated helper on this site, not a person or a therapist. I can answer common questions about sessions, fees and booking, and anything else can go to Rashin on WhatsApp.", chips: true };
+      if (RASHIN.test(t)) return { msg: "Rashin is a counselling psychologist with a Master\u2019s in Applied Psychology, specialised in Mindfulness-Integrated Cognitive Behavioural Therapy.", link: ["Read more about Rashin", "#about"], book: true };
+      if (WHERE.test(t)) return { msg: "Sessions are currently online through Google Meet, so you can attend from wherever you are.", book: true };
+      if (EMO.test(t) && !PRACTICAL.test(t)) return { msg: "I\u2019m sorry things feel hard right now. I can\u2019t offer counselling in this chat, but you don\u2019t need to be certain before reaching out. You can book a session to talk it through with Rashin.", book: true };
+      return null;
+    }
+    function search(q) {
+      var tokens = q.toLowerCase().split(/[^a-z0-9\u20b9]+/).filter(function (t) { return t.length > 1 && STOP.indexOf(t) < 0; });
+      var ranked = items.map(function (it) { return { it: it, s: score(it, tokens) }; }).sort(function (a, b) { return b.s - a.s; });
+      var best = ranked[0].s, res = [];
+      if (best >= 3) { res.push(ranked[0].it); if (ranked[1].s >= 3 && ranked[1].s >= best * 0.7) res.push(ranked[1].it); }
+      return res;
+    }
+    function ask(q) {
+      q = (q || "").trim(); if (!q) return;
+      input.value = "";
+      var spec = smalltalk(q);
+      if (!spec) {
+        var res = search(q);
+        spec = res.length ? { items: res, book: true }
+          : { msg: "I don\u2019t have an answer for that here. Please send your question on WhatsApp and Rashin will reply personally.", wa: ["Ask on WhatsApp", "Hello, I have a question: " + q] };
+      }
+      reply(spec, q);
+    }
+    var welcomed = false;
+    function setOpen(o) {
+      panel.hidden = !o; btn.setAttribute("aria-expanded", o ? "true" : "false");
+      if (o && !welcomed) { welcomed = true; reply({ msg: "Hello! Ask me about sessions, fees, booking, language or privacy.", chips: true }); }
+      if (o) { input.focus(); toEnd(); } else btn.focus();
+    }
+    btn.addEventListener("click", function () { setOpen(panel.hidden); });
+    document.getElementById("ask-x").addEventListener("click", function () { setOpen(false); });
+    document.getElementById("ask-go").addEventListener("click", function () { ask(input.value); });
+    input.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); ask(input.value); } });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !panel.hidden) setOpen(false); });
+    thread.addEventListener("click", function (e) {
+      var a = e.target.closest && e.target.closest("a");
+      if (a && (a.getAttribute("href") || "").charAt(0) === "#") { panel.hidden = true; btn.setAttribute("aria-expanded", "false"); }
     });
   })();
   document.querySelectorAll(".copy").forEach(function (b) {
