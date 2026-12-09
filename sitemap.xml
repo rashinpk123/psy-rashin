@@ -2,7 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://rashinpsy.in/</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-12-09</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://rashinpsy.in/articles/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rashinpsy.in/what-is-cbt/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rashinpsy.in/how-online-counselling-works/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://rashinpsy.in/anxiety-when-to-seek-help/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <priority>0.7</priority>
   </url>
 </urlset>
